@@ -26,6 +26,17 @@ data storage, multiple language support, and customizable themes.
 
 ---
 
+## Download APK
+
+Try Evently on your Android device.
+
+[Download Evently APK
+](https://drive.google.com/drive/folders/1bCk4bG8EbvZJQoevcos4Ld3N7UlNag3U?usp=sharing)
+
+> Note: This APK is provided for testing and demonstration purposes.
+
+---
+
 ## Features
 
 ### Authentication & Account Management
